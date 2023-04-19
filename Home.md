@@ -27,7 +27,7 @@ Tables in the wiki:
 [testemail@testemail.com](mailto:testemail@testemail.com)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=JbUSH6ZZ1LU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=JbUSH6ZZ1LU">
          <img src="https://img.youtube.com/vi/JbUSH6ZZ1LU/0.jpg" style="width:100%;">
       </a>
 </div>
