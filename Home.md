@@ -1,5 +1,11 @@
 Welcome to the _softwaredocumentationcourse_ wiki!
 
+
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#Heading-2)
+
+
 # Heading 1
 Here is my text.
 
